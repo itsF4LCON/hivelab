@@ -1,0 +1,2 @@
+198.51.100.233 - - [29/Nov/2026:15:29:08 +0000] "GET / HTTP/1.1" 200 153 "-" "Mozilla/5.0 (iPhone; CPU iPhone OS 13_2_3 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/13.0.3 Mobile/15E148 Safari/604.1"
+192.0.2.29 - - [29/Nov/2026:15:31:29 +0000] "GET / HTTP/1.1" 200 153 "-" "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"
