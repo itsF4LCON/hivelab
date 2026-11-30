@@ -1,0 +1,100 @@
+Nov 30 19:11:24 server sshd[27924]: Failed password for root from 192.0.2.68 port 41449 ssh2
+Nov 30 19:11:28 server sshd[20327]: Failed password for invalid user myuser from 203.0.113.46 port 57908 ssh2
+Nov 30 19:11:29 server sshd[20901]: Failed password for root from 192.0.2.68 port 36206 ssh2
+Nov 30 19:11:34 server sshd[20302]: Failed password for root from 192.0.2.68 port 54211 ssh2
+Nov 30 19:11:35 server sshd[25196]: Failed password for invalid user claude from 203.0.113.46 port 50886 ssh2
+Nov 30 19:11:39 server sshd[28762]: Failed password for root from 192.0.2.68 port 37357 ssh2
+Nov 30 19:11:41 server sshd[23150]: Failed password for invalid user username from 203.0.113.46 port 47470 ssh2
+Nov 30 19:11:44 server sshd[23769]: Failed password for root from 192.0.2.68 port 44676 ssh2
+Nov 30 19:11:48 server sshd[22997]: Failed password for invalid user azureuser from 203.0.113.46 port 42964 ssh2
+Nov 30 19:11:48 server sshd[24393]: Failed password for root from 192.0.2.68 port 39334 ssh2
+Nov 30 19:12:22 server sshd[29248]: Failed password for root from 192.0.2.68 port 52885 ssh2
+Nov 30 19:12:26 server sshd[22089]: Failed password for invalid user developer from 203.0.113.46 port 56842 ssh2
+Nov 30 19:12:27 server sshd[28321]: Failed password for root from 192.0.2.68 port 44010 ssh2
+Nov 30 19:12:32 server sshd[27576]: Failed password for root from 192.0.2.68 port 55635 ssh2
+Nov 30 19:12:34 server sshd[26592]: Failed password for invalid user elasticsearch from 203.0.113.46 port 36947 ssh2
+Nov 30 19:12:36 server sshd[27789]: Failed password for root from 192.0.2.68 port 49682 ssh2
+Nov 30 19:12:40 server sshd[22624]: Failed password for invalid user ansible from 203.0.113.46 port 57166 ssh2
+Nov 30 19:12:41 server sshd[26249]: Failed password for root from 192.0.2.68 port 52651 ssh2
+Nov 30 19:12:45 server sshd[28435]: Failed password for root from 192.0.2.68 port 38559 ssh2
+Nov 30 19:12:46 server sshd[24935]: Failed password for root from 203.0.113.46 port 35735 ssh2
+Nov 30 19:13:30 server sshd[25562]: Failed password for root from 192.0.2.68 port 43716 ssh2
+Nov 30 19:13:31 server sshd[27013]: Failed password for invalid user user1 from 203.0.113.46 port 42808 ssh2
+Nov 30 19:13:35 server sshd[27712]: Failed password for root from 192.0.2.68 port 52291 ssh2
+Nov 30 19:13:36 server sshd[26300]: Failed password for root from 192.0.2.157 port 45567 ssh2
+Nov 30 19:13:37 server sshd[28809]: Failed password for root from 198.51.100.120 port 57319 ssh2
+Nov 30 19:13:38 server sshd[24965]: Failed password for invalid user user from 203.0.113.46 port 46583 ssh2
+Nov 30 19:13:39 server sshd[27911]: Failed password for root from 192.0.2.68 port 33312 ssh2
+Nov 30 19:13:43 server sshd[23379]: Failed password for root from 192.0.2.68 port 45207 ssh2
+Nov 30 19:13:44 server sshd[26586]: Failed password for invalid user ts3 from 203.0.113.46 port 42301 ssh2
+Nov 30 19:13:47 server sshd[28416]: Failed password for root from 192.0.2.68 port 55862 ssh2
+Nov 30 19:14:20 server sshd[25818]: Failed password for root from 192.0.2.68 port 37017 ssh2
+Nov 30 19:14:25 server sshd[27849]: Failed password for root from 192.0.2.68 port 53711 ssh2
+Nov 30 19:14:26 server sshd[22982]: Failed password for invalid user ubuntu from 203.0.113.46 port 51027 ssh2
+Nov 30 19:14:29 server sshd[25139]: Failed password for root from 192.0.2.68 port 58433 ssh2
+Nov 30 19:14:32 server sshd[20586]: Failed password for root from 203.0.113.46 port 46056 ssh2
+Nov 30 19:14:34 server sshd[24326]: Failed password for root from 192.0.2.68 port 42211 ssh2
+Nov 30 19:14:38 server sshd[22777]: Failed password for root from 192.0.2.68 port 37840 ssh2
+Nov 30 19:14:39 server sshd[23898]: Failed password for root from 203.0.113.46 port 46650 ssh2
+Nov 30 19:14:44 server sshd[24749]: Failed password for root from 192.0.2.68 port 41589 ssh2
+Nov 30 19:14:45 server sshd[25945]: Failed password for invalid user osmc from 203.0.113.46 port 53814 ssh2
+Nov 30 19:15:21 server sshd[21033]: Failed password for root from 192.0.2.68 port 56117 ssh2
+Nov 30 19:15:25 server sshd[28906]: Failed password for root from 203.0.113.46 port 38357 ssh2
+Nov 30 19:15:26 server sshd[25391]: Failed password for root from 192.0.2.68 port 58503 ssh2
+Nov 30 19:15:31 server sshd[28399]: Failed password for root from 192.0.2.68 port 51898 ssh2
+Nov 30 19:15:32 server sshd[26581]: Failed password for root from 203.0.113.46 port 51448 ssh2
+Nov 30 19:15:35 server sshd[24692]: Failed password for root from 192.0.2.68 port 60676 ssh2
+Nov 30 19:15:39 server sshd[23097]: Failed password for invalid user user from 203.0.113.46 port 51724 ssh2
+Nov 30 19:15:40 server sshd[28653]: Failed password for root from 192.0.2.68 port 47727 ssh2
+Nov 30 19:15:45 server sshd[27295]: Failed password for invalid user amir from 203.0.113.46 port 60550 ssh2
+Nov 30 19:15:45 server sshd[28086]: Failed password for root from 192.0.2.68 port 50693 ssh2
+Nov 30 19:16:24 server sshd[29203]: Failed password for invalid user erp from 203.0.113.46 port 45218 ssh2
+Nov 30 19:16:25 server sshd[20225]: Failed password for root from 192.0.2.68 port 55607 ssh2
+Nov 30 19:16:30 server sshd[25021]: Failed password for root from 192.0.2.68 port 36111 ssh2
+Nov 30 19:16:30 server sshd[26688]: Failed password for invalid user sam from 203.0.113.46 port 39876 ssh2
+Nov 30 19:16:31 server sshd[23742]: Failed password for root from 192.0.2.157 port 50159 ssh2
+Nov 30 19:16:36 server sshd[25939]: Failed password for root from 192.0.2.68 port 54264 ssh2
+Nov 30 19:16:37 server sshd[26338]: Failed password for invalid user nexus from 203.0.113.46 port 36829 ssh2
+Nov 30 19:16:40 server sshd[27468]: Failed password for root from 192.0.2.68 port 51808 ssh2
+Nov 30 19:16:44 server sshd[26763]: Failed password for invalid user s8jacintha from 203.0.113.46 port 59974 ssh2
+Nov 30 19:16:45 server sshd[23763]: Failed password for root from 192.0.2.68 port 51676 ssh2
+Nov 30 19:17:23 server sshd[25172]: Failed password for root from 192.0.2.68 port 47400 ssh2
+Nov 30 19:17:24 server sshd[21420]: Failed password for root from 203.0.113.46 port 37545 ssh2
+Nov 30 19:17:27 server sshd[20967]: Failed password for root from 192.0.2.68 port 45954 ssh2
+Nov 30 19:17:31 server sshd[20186]: Failed password for root from 203.0.113.46 port 51254 ssh2
+Nov 30 19:17:32 server sshd[23161]: Failed password for root from 192.0.2.68 port 37554 ssh2
+Nov 30 19:17:37 server sshd[26633]: Failed password for root from 192.0.2.68 port 35153 ssh2
+Nov 30 19:17:37 server sshd[28130]: Failed password for root from 203.0.113.46 port 42715 ssh2
+Nov 30 19:17:42 server sshd[24220]: Failed password for root from 192.0.2.68 port 39877 ssh2
+Nov 30 19:17:44 server sshd[23259]: Failed password for root from 203.0.113.46 port 50543 ssh2
+Nov 30 19:17:47 server sshd[29833]: Failed password for root from 192.0.2.68 port 35081 ssh2
+Nov 30 19:18:25 server sshd[27356]: Failed password for invalid user fede from 203.0.113.46 port 33573 ssh2
+Nov 30 19:18:27 server sshd[20110]: Failed password for root from 192.0.2.68 port 38174 ssh2
+Nov 30 19:18:31 server sshd[29181]: Failed password for invalid user grid from 203.0.113.46 port 57642 ssh2
+Nov 30 19:18:32 server sshd[21959]: Failed password for root from 192.0.2.68 port 34357 ssh2
+Nov 30 19:18:36 server sshd[26924]: Failed password for root from 192.0.2.68 port 52411 ssh2
+Nov 30 19:18:38 server sshd[20255]: Failed password for invalid user djangouser from 203.0.113.46 port 53865 ssh2
+Nov 30 19:18:41 server sshd[29293]: Failed password for root from 192.0.2.68 port 32995 ssh2
+Nov 30 19:18:44 server sshd[21943]: Failed password for invalid user devops from 203.0.113.46 port 43574 ssh2
+Nov 30 19:18:45 server sshd[24650]: Failed password for root from 192.0.2.68 port 33220 ssh2
+Nov 30 19:18:47 server sshd[28387]: Failed password for invalid user ubuntu from 192.0.2.236 port 46894 ssh2
+Nov 30 19:19:24 server sshd[22233]: Failed password for root from 203.0.113.46 port 54799 ssh2
+Nov 30 19:19:27 server sshd[26046]: Failed password for root from 192.0.2.68 port 41017 ssh2
+Nov 30 19:19:31 server sshd[28519]: Failed password for invalid user test from 203.0.113.46 port 54062 ssh2
+Nov 30 19:19:32 server sshd[24006]: Failed password for root from 192.0.2.68 port 51211 ssh2
+Nov 30 19:19:37 server sshd[22196]: Failed password for root from 192.0.2.68 port 50118 ssh2
+Nov 30 19:19:37 server sshd[27733]: Failed password for invalid user crafty from 203.0.113.46 port 40426 ssh2
+Nov 30 19:19:42 server sshd[26625]: Failed password for root from 192.0.2.68 port 47518 ssh2
+Nov 30 19:19:43 server sshd[21893]: Failed password for root from 203.0.113.46 port 54590 ssh2
+Nov 30 19:19:47 server sshd[25142]: Failed password for root from 192.0.2.68 port 34625 ssh2
+Nov 30 19:19:49 server sshd[24904]: Failed password for invalid user testuser from 203.0.113.46 port 45451 ssh2
+Nov 30 19:20:23 server sshd[24568]: Failed password for root from 192.0.2.68 port 40483 ssh2
+Nov 30 19:20:27 server sshd[23120]: Failed password for root from 192.0.2.68 port 55629 ssh2
+Nov 30 19:20:28 server sshd[27341]: Failed password for invalid user jenkins from 203.0.113.46 port 39509 ssh2
+Nov 30 19:20:33 server sshd[25692]: Failed password for root from 192.0.2.68 port 42926 ssh2
+Nov 30 19:20:35 server sshd[21826]: Failed password for invalid user garcia from 203.0.113.46 port 33010 ssh2
+Nov 30 19:20:37 server sshd[26934]: Failed password for root from 192.0.2.68 port 56005 ssh2
+Nov 30 19:20:41 server sshd[25517]: Failed password for root from 203.0.113.46 port 40965 ssh2
+Nov 30 19:20:42 server sshd[25947]: Failed password for root from 192.0.2.68 port 38987 ssh2
+Nov 30 19:20:47 server sshd[24960]: Failed password for root from 192.0.2.68 port 37851 ssh2
+Nov 30 19:20:48 server sshd[27716]: Failed password for invalid user kevin from 203.0.113.46 port 47729 ssh2
