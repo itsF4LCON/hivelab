@@ -1,0 +1,85 @@
+Dec 12 21:29:25 server sshd[21936]: Failed password for invalid user user from 192.0.2.15 port 38689 ssh2
+Dec 12 21:29:29 server sshd[28387]: Failed password for invalid user ubuntu from 192.0.2.15 port 45880 ssh2
+Dec 12 21:29:43 server sshd[25353]: Failed password for invalid user kafka from 192.0.2.15 port 41451 ssh2
+Dec 12 21:29:46 server sshd[24740]: Failed password for invalid user ubuntu from 192.0.2.15 port 60235 ssh2
+Dec 12 21:29:49 server sshd[20885]: Failed password for invalid user test from 192.0.2.15 port 55258 ssh2
+Dec 12 21:29:51 server sshd[29433]: Failed password for invalid user deploy from 192.0.2.15 port 47747 ssh2
+Dec 12 21:29:55 server sshd[25635]: Failed password for invalid user ansible from 192.0.2.15 port 58882 ssh2
+Dec 12 21:30:00 server sshd[27100]: Failed password for invalid user deploy from 192.0.2.15 port 41399 ssh2
+Dec 12 21:30:02 server sshd[20421]: Failed password for invalid user odoo from 192.0.2.15 port 34911 ssh2
+Dec 12 21:30:19 server sshd[26633]: Failed password for invalid user mehdi from 203.0.113.45 port 34663 ssh2
+Dec 12 21:30:21 server sshd[20783]: Failed password for invalid user mehdi from 203.0.113.45 port 37315 ssh2
+Dec 12 21:30:37 server sshd[23285]: Failed password for root from 203.0.113.171 port 55939 ssh2
+Dec 12 21:32:00 server sshd[22307]: Failed password for root from 203.0.113.171 port 35291 ssh2
+Dec 12 21:33:21 server sshd[28572]: Failed password for root from 203.0.113.171 port 34901 ssh2
+Dec 12 21:34:20 server sshd[22898]: Failed password for invalid user admin from 198.51.100.72 port 60228 ssh2
+Dec 12 21:34:21 server sshd[20378]: Failed password for invalid user admin from 198.51.100.72 port 38554 ssh2
+Dec 12 21:34:22 server sshd[27444]: Failed password for invalid user admin from 198.51.100.72 port 57022 ssh2
+Dec 12 21:34:31 server sshd[27983]: Failed password for invalid user jerimiah from 203.0.113.117 port 57885 ssh2
+Dec 12 21:34:32 server sshd[23813]: Failed password for invalid user jerimiah from 203.0.113.117 port 35129 ssh2
+Dec 12 21:34:33 server sshd[28243]: Failed password for invalid user jerimiah from 203.0.113.117 port 54424 ssh2
+Dec 12 21:34:34 server sshd[23988]: Failed password for invalid user jerimiah from 203.0.113.117 port 58431 ssh2
+Dec 12 21:34:35 server sshd[27982]: Failed password for invalid user jerimiah from 203.0.113.117 port 49516 ssh2
+Dec 12 21:34:43 server sshd[26274]: Failed password for root from 203.0.113.171 port 42364 ssh2
+Dec 12 21:35:47 server sshd[24040]: Failed password for root from 192.0.2.63 port 50757 ssh2
+Dec 12 21:35:50 server sshd[20021]: Failed password for root from 192.0.2.63 port 39813 ssh2
+Dec 12 21:36:06 server sshd[25100]: Failed password for root from 203.0.113.171 port 44357 ssh2
+Dec 12 21:36:54 server sshd[26744]: Failed password for root from 192.0.2.188 port 36655 ssh2
+Dec 12 21:36:56 server sshd[22212]: Failed password for root from 192.0.2.188 port 43976 ssh2
+Dec 12 21:37:29 server sshd[21326]: Failed password for root from 203.0.113.171 port 33297 ssh2
+Dec 12 21:38:29 server sshd[27974]: Failed password for root from 203.0.113.45 port 50920 ssh2
+Dec 12 21:38:31 server sshd[29339]: Failed password for root from 203.0.113.45 port 36822 ssh2
+Dec 12 21:38:52 server sshd[29092]: Failed password for root from 203.0.113.171 port 34477 ssh2
+Dec 12 21:40:18 server sshd[20093]: Failed password for root from 203.0.113.171 port 47212 ssh2
+Dec 12 21:41:45 server sshd[29684]: Failed password for root from 203.0.113.171 port 38360 ssh2
+Dec 12 21:42:36 server sshd[29907]: Failed password for invalid user tomek from 192.0.2.202 port 35755 ssh2
+Dec 12 21:43:10 server sshd[26093]: Failed password for root from 203.0.113.171 port 48498 ssh2
+Dec 12 21:44:36 server sshd[25028]: Failed password for root from 203.0.113.171 port 55461 ssh2
+Dec 12 21:44:51 server sshd[28201]: Failed password for root from 192.0.2.63 port 59919 ssh2
+Dec 12 21:44:53 server sshd[25864]: Failed password for root from 192.0.2.63 port 45402 ssh2
+Dec 12 21:46:01 server sshd[29595]: Failed password for root from 203.0.113.171 port 43743 ssh2
+Dec 12 21:46:09 server sshd[28316]: Failed password for root from 192.0.2.188 port 57749 ssh2
+Dec 12 21:46:41 server sshd[24044]: Failed password for invalid user oracle from 203.0.113.45 port 60718 ssh2
+Dec 12 21:46:43 server sshd[26589]: Failed password for invalid user oracle from 203.0.113.45 port 49611 ssh2
+Dec 12 21:47:23 server sshd[24703]: Failed password for root from 203.0.113.171 port 50176 ssh2
+Dec 12 21:48:33 server sshd[20571]: Failed password for root from 203.0.113.83 port 59972 ssh2
+Dec 12 21:48:44 server sshd[28683]: Failed password for root from 203.0.113.171 port 52445 ssh2
+Dec 12 21:50:07 server sshd[29359]: Failed password for invalid user admin from 203.0.113.171 port 41888 ssh2
+Dec 12 21:51:30 server sshd[24253]: Failed password for invalid user admin from 203.0.113.171 port 53806 ssh2
+Dec 12 21:52:51 server sshd[28731]: Failed password for invalid user admin from 203.0.113.171 port 47322 ssh2
+Dec 12 21:53:58 server sshd[29945]: Failed password for root from 192.0.2.63 port 43272 ssh2
+Dec 12 21:54:01 server sshd[21883]: Failed password for root from 192.0.2.63 port 44350 ssh2
+Dec 12 21:54:11 server sshd[26574]: Failed password for invalid user admin from 203.0.113.171 port 41485 ssh2
+Dec 12 21:55:34 server sshd[26258]: Failed password for invalid user admin from 203.0.113.171 port 56395 ssh2
+Dec 12 21:55:40 server sshd[28998]: Failed password for root from 192.0.2.188 port 50299 ssh2
+Dec 12 21:55:43 server sshd[28868]: Failed password for root from 192.0.2.188 port 56078 ssh2
+Dec 12 21:56:56 server sshd[24641]: Failed password for invalid user admin from 203.0.113.171 port 59871 ssh2
+Dec 12 21:57:20 server sshd[20145]: Failed password for invalid user minecraft from 192.0.2.202 port 48450 ssh2
+Dec 12 21:57:22 server sshd[28059]: Failed password for invalid user minecraft from 192.0.2.202 port 55759 ssh2
+Dec 12 21:58:16 server sshd[24440]: Failed password for invalid user admin from 203.0.113.171 port 56998 ssh2
+Dec 12 21:59:36 server sshd[20939]: Failed password for invalid user admin from 203.0.113.171 port 42104 ssh2
+Dec 12 22:00:52 server sshd[28731]: Failed password for invalid user admin from 203.0.113.171 port 37409 ssh2
+Dec 12 22:01:23 server sshd[20207]: Failed password for root from 198.51.100.214 port 52627 ssh2
+Dec 12 22:01:25 server sshd[27285]: Failed password for root from 198.51.100.214 port 52036 ssh2
+Dec 12 22:01:28 server sshd[24902]: Failed password for root from 198.51.100.214 port 42583 ssh2
+Dec 12 22:02:10 server sshd[22624]: Failed password for invalid user admin from 203.0.113.171 port 49372 ssh2
+Dec 12 22:03:26 server sshd[23190]: Failed password for invalid user admin from 203.0.113.171 port 54571 ssh2
+Dec 12 22:03:45 server sshd[27461]: Failed password for root from 198.51.100.30 port 39416 ssh2
+Dec 12 22:03:47 server sshd[26904]: Failed password for root from 198.51.100.30 port 42897 ssh2
+Dec 12 22:03:50 server sshd[26034]: Failed password for root from 198.51.100.30 port 36008 ssh2
+Dec 12 22:04:41 server sshd[22087]: Failed password for invalid user admin from 203.0.113.171 port 60584 ssh2
+Dec 12 22:05:58 server sshd[27964]: Failed password for invalid user admin from 203.0.113.171 port 48394 ssh2
+Dec 12 22:07:14 server sshd[24085]: Failed password for invalid user admin from 203.0.113.171 port 41349 ssh2
+Dec 12 22:08:34 server sshd[25005]: Failed password for invalid user admin from 203.0.113.171 port 59129 ssh2
+Dec 12 22:09:55 server sshd[22108]: Failed password for invalid user admin from 203.0.113.171 port 42015 ssh2
+Dec 12 22:09:59 server sshd[28173]: Failed password for root from 198.51.100.30 port 44749 ssh2
+Dec 12 22:10:01 server sshd[23534]: Failed password for root from 198.51.100.30 port 46031 ssh2
+Dec 12 22:11:15 server sshd[27371]: Failed password for invalid user admin from 203.0.113.171 port 55487 ssh2
+Dec 12 22:12:35 server sshd[29720]: Failed password for invalid user admin from 203.0.113.171 port 53038 ssh2
+Dec 12 22:13:37 server sshd[27136]: Failed password for root from 198.51.100.214 port 57660 ssh2
+Dec 12 22:13:40 server sshd[27762]: Failed password for root from 198.51.100.214 port 59204 ssh2
+Dec 12 22:13:49 server sshd[23776]: Failed password for invalid user admin from 203.0.113.171 port 58202 ssh2
+Dec 12 22:14:56 server sshd[22269]: Failed password for root from 198.51.100.30 port 56548 ssh2
+Dec 12 22:14:59 server sshd[24023]: Failed password for root from 198.51.100.30 port 46510 ssh2
+Dec 12 22:15:06 server sshd[28080]: Failed password for invalid user admin1 from 203.0.113.171 port 35927 ssh2
+Dec 12 22:16:20 server sshd[29121]: Failed password for invalid user admin1 from 203.0.113.171 port 53277 ssh2
