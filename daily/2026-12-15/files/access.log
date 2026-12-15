@@ -1,0 +1,1 @@
+192.0.2.22 - - [15/Dec/2026:01:51:04 +0000] "GET / HTTP/1.1" 200 153 "-" "Hello from Palo Alto Networks, find out more about our scans in https://docs-cortex.paloaltonetworks.com/r/1/Cortex-Xpanse/Scanning-activity"
