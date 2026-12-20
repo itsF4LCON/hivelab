@@ -1,0 +1,82 @@
+Dec 20 11:07:12 server sshd[28538]: Failed password for root from 203.0.113.248 port 51531 ssh2
+Dec 20 11:09:55 server sshd[29732]: Failed password for root from 203.0.113.248 port 46228 ssh2
+Dec 20 11:11:12 server sshd[28490]: Failed password for invalid user leona from 203.0.113.153 port 37524 ssh2
+Dec 20 11:11:13 server sshd[28282]: Failed password for invalid user lexy from 203.0.113.153 port 54852 ssh2
+Dec 20 11:11:14 server sshd[29745]: Failed password for invalid user lexy from 203.0.113.153 port 34787 ssh2
+Dec 20 11:12:22 server sshd[21863]: Failed password for invalid user uucp from 192.0.2.220 port 50757 ssh2
+Dec 20 11:12:54 server sshd[27727]: Failed password for root from 203.0.113.248 port 36340 ssh2
+Dec 20 11:15:26 server sshd[20372]: Failed password for root from 198.51.100.91 port 37066 ssh2
+Dec 20 11:15:36 server sshd[22920]: Failed password for root from 203.0.113.248 port 54798 ssh2
+Dec 20 11:17:36 server sshd[26684]: Failed password for root from 198.51.100.80 port 33966 ssh2
+Dec 20 11:17:37 server sshd[22335]: Failed password for root from 198.51.100.80 port 46012 ssh2
+Dec 20 11:17:39 server sshd[23022]: Failed password for root from 198.51.100.80 port 46487 ssh2
+Dec 20 11:17:40 server sshd[23384]: Failed password for root from 198.51.100.80 port 45154 ssh2
+Dec 20 11:18:17 server sshd[21085]: Failed password for root from 203.0.113.248 port 50578 ssh2
+Dec 20 11:19:34 server sshd[29677]: Failed password for root from 198.51.100.154 port 47329 ssh2
+Dec 20 11:19:35 server sshd[21537]: Failed password for root from 198.51.100.154 port 57500 ssh2
+Dec 20 11:19:36 server sshd[28210]: Failed password for root from 198.51.100.154 port 46982 ssh2
+Dec 20 11:19:37 server sshd[26844]: Failed password for root from 198.51.100.154 port 50311 ssh2
+Dec 20 11:20:19 server sshd[20034]: Failed password for invalid user usuario1 from 198.51.100.69 port 40602 ssh2
+Dec 20 11:21:00 server sshd[20723]: Failed password for root from 203.0.113.248 port 40639 ssh2
+Dec 20 11:23:40 server sshd[28783]: Failed password for root from 203.0.113.248 port 40051 ssh2
+Dec 20 11:28:34 server sshd[27041]: Failed password for root from 192.0.2.213 port 51481 ssh2
+Dec 20 11:28:37 server sshd[28097]: Failed password for root from 192.0.2.213 port 60508 ssh2
+Dec 20 11:28:43 server sshd[29583]: Failed password for invalid user admin from 192.0.2.102 port 47206 ssh2
+Dec 20 11:28:44 server sshd[21712]: Failed password for invalid user admin from 192.0.2.102 port 45661 ssh2
+Dec 20 11:28:45 server sshd[25509]: Failed password for invalid user admin from 192.0.2.102 port 58711 ssh2
+Dec 20 11:29:48 server sshd[23882]: Failed password for root from 198.51.100.205 port 53720 ssh2
+Dec 20 11:29:49 server sshd[23070]: Failed password for root from 198.51.100.205 port 58597 ssh2
+Dec 20 11:29:54 server sshd[24613]: Failed password for root from 198.51.100.205 port 40721 ssh2
+Dec 20 11:29:55 server sshd[28277]: Failed password for root from 198.51.100.205 port 45756 ssh2
+Dec 20 11:29:56 server sshd[29384]: Failed password for root from 198.51.100.205 port 56002 ssh2
+Dec 20 11:29:58 server sshd[28553]: Failed password for root from 198.51.100.205 port 38712 ssh2
+Dec 20 11:33:05 server sshd[28086]: Failed password for invalid user admin from 203.0.113.153 port 46977 ssh2
+Dec 20 11:33:06 server sshd[23090]: Failed password for invalid user admin from 203.0.113.153 port 54667 ssh2
+Dec 20 11:33:07 server sshd[20535]: Failed password for invalid user admin from 203.0.113.153 port 51996 ssh2
+Dec 20 11:33:44 server sshd[23822]: Failed password for root from 198.51.100.154 port 56779 ssh2
+Dec 20 11:33:45 server sshd[20025]: Failed password for root from 198.51.100.154 port 44410 ssh2
+Dec 20 11:33:46 server sshd[26323]: Failed password for root from 198.51.100.154 port 54349 ssh2
+Dec 20 11:33:47 server sshd[28112]: Failed password for root from 198.51.100.154 port 56183 ssh2
+Dec 20 11:36:54 server sshd[24793]: Failed password for invalid user adm from 192.0.2.220 port 43732 ssh2
+Dec 20 11:42:43 server sshd[22036]: Failed password for root from 198.51.100.154 port 38589 ssh2
+Dec 20 11:42:44 server sshd[28094]: Failed password for root from 198.51.100.154 port 53087 ssh2
+Dec 20 11:42:45 server sshd[24979]: Failed password for root from 198.51.100.154 port 43246 ssh2
+Dec 20 11:42:46 server sshd[21978]: Failed password for root from 198.51.100.154 port 54078 ssh2
+Dec 20 11:51:31 server sshd[21587]: Failed password for root from 198.51.100.154 port 56830 ssh2
+Dec 20 11:51:33 server sshd[22043]: Failed password for root from 198.51.100.154 port 46739 ssh2
+Dec 20 11:51:34 server sshd[21849]: Failed password for root from 198.51.100.154 port 46918 ssh2
+Dec 20 11:51:35 server sshd[22700]: Failed password for root from 198.51.100.154 port 56327 ssh2
+Dec 20 11:56:18 server sshd[24719]: Failed password for root from 198.51.100.69 port 36893 ssh2
+Dec 20 11:59:43 server sshd[27256]: Failed password for root from 198.51.100.154 port 37008 ssh2
+Dec 20 11:59:44 server sshd[25378]: Failed password for root from 198.51.100.154 port 43223 ssh2
+Dec 20 11:59:46 server sshd[26620]: Failed password for root from 198.51.100.154 port 33475 ssh2
+Dec 20 11:59:47 server sshd[25059]: Failed password for root from 198.51.100.154 port 49902 ssh2
+Dec 20 12:07:07 server sshd[29246]: Failed password for root from 192.0.2.186 port 34911 ssh2
+Dec 20 12:07:08 server sshd[22452]: Failed password for root from 192.0.2.186 port 49300 ssh2
+Dec 20 12:07:09 server sshd[20781]: Failed password for root from 192.0.2.186 port 47059 ssh2
+Dec 20 12:07:10 server sshd[25282]: Failed password for root from 192.0.2.186 port 51720 ssh2
+Dec 20 12:08:04 server sshd[22130]: Failed password for root from 198.51.100.66 port 53227 ssh2
+Dec 20 12:08:05 server sshd[23778]: Failed password for root from 198.51.100.66 port 57448 ssh2
+Dec 20 12:08:07 server sshd[25227]: Failed password for root from 198.51.100.66 port 40772 ssh2
+Dec 20 12:08:08 server sshd[28030]: Failed password for root from 198.51.100.66 port 58987 ssh2
+Dec 20 12:08:23 server sshd[23246]: Failed password for root from 198.51.100.154 port 43184 ssh2
+Dec 20 12:08:24 server sshd[23379]: Failed password for root from 198.51.100.154 port 45547 ssh2
+Dec 20 12:08:25 server sshd[21905]: Failed password for root from 198.51.100.154 port 38202 ssh2
+Dec 20 12:08:26 server sshd[22206]: Failed password for root from 198.51.100.154 port 58949 ssh2
+Dec 20 12:16:57 server sshd[21237]: Failed password for root from 198.51.100.154 port 33127 ssh2
+Dec 20 12:16:58 server sshd[22521]: Failed password for root from 198.51.100.154 port 38585 ssh2
+Dec 20 12:16:59 server sshd[29390]: Failed password for root from 198.51.100.154 port 32786 ssh2
+Dec 20 12:17:00 server sshd[27569]: Failed password for root from 198.51.100.154 port 43382 ssh2
+Dec 20 12:18:41 server sshd[25022]: Failed password for invalid user ftpuser from 192.0.2.220 port 57036 ssh2
+Dec 20 12:22:14 server sshd[23443]: Failed password for root from 192.0.2.186 port 56527 ssh2
+Dec 20 12:22:15 server sshd[22911]: Failed password for root from 192.0.2.186 port 43974 ssh2
+Dec 20 12:22:16 server sshd[25304]: Failed password for root from 192.0.2.186 port 44906 ssh2
+Dec 20 12:22:17 server sshd[22134]: Failed password for root from 192.0.2.186 port 56248 ssh2
+Dec 20 12:23:01 server sshd[24737]: Failed password for root from 198.51.100.66 port 46707 ssh2
+Dec 20 12:23:02 server sshd[23821]: Failed password for root from 198.51.100.66 port 46876 ssh2
+Dec 20 12:23:04 server sshd[24901]: Failed password for root from 198.51.100.66 port 52059 ssh2
+Dec 20 12:23:05 server sshd[24216]: Failed password for root from 198.51.100.66 port 46592 ssh2
+Dec 20 12:25:01 server sshd[26892]: Failed password for root from 198.51.100.154 port 39144 ssh2
+Dec 20 12:25:02 server sshd[28070]: Failed password for root from 198.51.100.154 port 60093 ssh2
+Dec 20 12:25:03 server sshd[25310]: Failed password for root from 198.51.100.154 port 36062 ssh2
+Dec 20 12:25:04 server sshd[25871]: Failed password for root from 198.51.100.154 port 33293 ssh2
