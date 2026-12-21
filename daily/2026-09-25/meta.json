@@ -12,7 +12,7 @@
    "Count per IP: `grep -o 'from [0-9.]*' ~/challenge/auth.log | sort | uniq -c | sort -rn`. Swap the pattern for usernames: `grep -o 'for [a-z ]*from'`.",
    "`awk '{print $3}' ~/challenge/honeypot-capture.txt | sort | uniq -c | sort -rn` counts usernames, `$4` counts passwords. For countries, look each IP up in countries.txt with `grep`."
   ],
-  "learned": "`203.0.113.113` alone made 82 of the 96 attempts, a typical brute-force bot working through a password list. `root` was the favorite username. Bots go for accounts that exist on almost every server. The most tried password was `123456`. If it's on a bot's list, it's not a password. `/.env`: the scanner was looking for an `.env` file, where apps keep database passwords and API keys.\n\nIn the last 24 hours hive caught 6,934 attempts from 89 networks.\nCome back tomorrow for new logs, or see them live at https://xivlabs.tech/#attacks.",
+  "learned": "`203.0.113.113` alone made 82 of the 96 attempts, a typical brute-force bot working through a password list. `root` was the favorite username. Bots go for accounts that exist on almost every server. The most tried password was `123456`. If it's on a bot's list, it's not a password. `/.env`: the scanner was looking for an `.env` file, where apps keep database passwords and API keys.\n\nIn the last 24 hours hive caught 6,934 attempts from 89 networks.\nCome back tomorrow for new logs, or see them live at https://rangeerts.me/#attacks.",
   "questions": [
    {
     "prompt": "Which IP address had the most failed SSH logins in auth.log?",

@@ -12,7 +12,7 @@
    "Count per IP: `grep -o 'from [0-9.]*' ~/challenge/auth.log | sort | uniq -c | sort -rn`. Swap the pattern for usernames: `grep -o 'for [a-z ]*from'`.",
    "`awk '{print $3}' ~/challenge/honeypot-capture.txt | sort | uniq -c | sort -rn` counts usernames, `$4` counts passwords. For countries, look each IP up in countries.txt with `grep`."
   ],
-  "learned": "`root` was the favorite username. Bots go for accounts that exist on almost every server. The most tried password was `Pass@1234`. If it's on a bot's list, it's not a password. `/.env`: the scanner was looking for an `.env` file, where apps keep database passwords and API keys.\n\nIn the last 24 hours hive caught 9,639 attempts from 215 networks.\nCome back tomorrow for new logs, or see them live at https://xivlabs.tech/#attacks.",
+  "learned": "`root` was the favorite username. Bots go for accounts that exist on almost every server. The most tried password was `Pass@1234`. If it's on a bot's list, it's not a password. `/.env`: the scanner was looking for an `.env` file, where apps keep database passwords and API keys.\n\nIn the last 24 hours hive caught 9,639 attempts from 215 networks.\nCome back tomorrow for new logs, or see them live at https://rangeerts.me/#attacks.",
   "questions": [
    {
     "prompt": "Which username did the bots try most often?",

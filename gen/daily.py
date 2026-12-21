@@ -9,7 +9,7 @@ from collections import Counter
 from datetime import datetime, timezone
 from pathlib import Path
 
-HIVE = "https://hive.xivlabs.tech"
+HIVE = "https://hive.rangeerts.me"
 MIN_EVENTS = 20
 SERVER_USERS = {"root"}
 DOC_NETS = ["203.0.113", "198.51.100", "192.0.2"]
@@ -127,7 +127,7 @@ Your files in ~/challenge:
     learned = " ".join(notes) + f"""
 
 In the last 24 hours hive caught {stats.get('total_24h', 0):,} attempts from {stats.get('unique_sources_24h', 0)} networks.
-Come back tomorrow for new logs, or see them live at https://xivlabs.tech/#attacks."""
+Come back tomorrow for new logs, or see them live at https://rangeerts.me/#attacks."""
 
     meta = {
         "id": f"daily-{date}",

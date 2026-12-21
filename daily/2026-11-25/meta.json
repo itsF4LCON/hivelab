@@ -12,7 +12,7 @@
    "Count per IP: `grep -o 'from [0-9.]*' ~/challenge/auth.log | sort | uniq -c | sort -rn`. Swap the pattern for usernames: `grep -o 'for [a-z ]*from'`.",
    "`awk '{print $3}' ~/challenge/honeypot-capture.txt | sort | uniq -c | sort -rn` counts usernames, `$4` counts passwords. For countries, look each IP up in countries.txt with `grep`."
   ],
-  "learned": "`198.51.100.224` alone made 60 of the 97 attempts, a typical brute-force bot working through a password list. `root` was the favorite username. Bots go for accounts that exist on almost every server. `/SDK/webLanguage`: the scanner was looking for Hikvision cameras vulnerable to CVE-2021-36260 (remote command execution). `/.env`: the scanner was looking for an `.env` file, where apps keep database passwords and API keys.\n\nIn the last 24 hours hive caught 5,114 attempts from 171 networks.\nCome back tomorrow for new logs, or see them live at https://xivlabs.tech/#attacks.",
+  "learned": "`198.51.100.224` alone made 60 of the 97 attempts, a typical brute-force bot working through a password list. `root` was the favorite username. Bots go for accounts that exist on almost every server. `/SDK/webLanguage`: the scanner was looking for Hikvision cameras vulnerable to CVE-2021-36260 (remote command execution). `/.env`: the scanner was looking for an `.env` file, where apps keep database passwords and API keys.\n\nIn the last 24 hours hive caught 5,114 attempts from 171 networks.\nCome back tomorrow for new logs, or see them live at https://rangeerts.me/#attacks.",
   "questions": [
    {
     "prompt": "Which IP address had the most failed SSH logins in auth.log?",

@@ -6,7 +6,7 @@ my honeypot.
 
 Two ways to play:
 
-- **In your browser** at [learn.xivlabs.tech](https://learn.xivlabs.tech). A small Alpine Linux machine runs inside
+- **In your browser** at [learn.rangeerts.me](https://learn.rangeerts.me). A small Alpine Linux machine runs inside
   the page ([v86](https://github.com/copy/v86)), so there's nothing to install and no account.
 - **On your own machine** with Docker:
 
