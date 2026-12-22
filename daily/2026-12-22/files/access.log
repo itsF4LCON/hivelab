@@ -1,0 +1,5 @@
+203.0.113.224 - - [22/Dec/2026:13:06:07 +0000] "GET / HTTP/1.1" 200 153 "-" "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/158.0.0.0 Safari/537.36"
+203.0.113.137 - - [22/Dec/2026:13:10:27 +0000] "GET /hudson HTTP/1.1" 404 153 "-" "Mozilla/5.0 zgrab/0.x"
+203.0.113.207 - - [22/Dec/2026:13:12:52 +0000] "GET / HTTP/1.1" 200 153 "-" "Mozilla/5.0 (X11; Ubuntu; Linux x86_64; rv:71.0) Gecko/20100101 Firefox/71.0"
+203.0.113.169 - - [22/Dec/2026:13:43:59 +0000] "GET / HTTP/1.1" 200 153 "-" "Mozilla/5.0"
+198.51.100.67 - - [22/Dec/2026:13:49:53 +0000] "GET / HTTP/1.1" 200 153 "-" "Mozilla/5.0 (Macintosh; Intel Mac OS X 13_1) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/108.0.0.0 Safari/537.36"
