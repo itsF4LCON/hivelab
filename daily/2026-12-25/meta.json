@@ -1,0 +1,49 @@
+[
+ {
+  "id": "daily-2026-12-25",
+  "track": "daily",
+  "title": "Daily: 2026-12-25",
+  "difficulty": 2,
+  "root": false,
+  "type": "questions",
+  "story": "These logs are real. They come from hive, a honeypot on the internet, between 12:34 and 13:55 UTC on 2026-12-25.\nEvery line is a bot trying to break in. (IP addresses are replaced with example addresses, but everything else is what really happened.)\n\nYour files in ~/challenge:\n- `auth.log`: SSH login attempts, exactly as a real server logs them\n- `honeypot-capture.txt`: the passwords the bots tried (only a honeypot can see these)\n- `countries.txt`: which country each IP is in\n- `access.log`: web requests, in nginx's log format",
+  "hints": [
+   "`grep`, `sort`, `uniq -c` and `sort -rn` answer most questions. Try `grep 'Failed password' ~/challenge/auth.log | head`.",
+   "Count per IP: `grep -o 'from [0-9.]*' ~/challenge/auth.log | sort | uniq -c | sort -rn`. Swap the pattern for usernames: `grep -o 'for [a-z ]*from'`.",
+   "`awk '{print $3}' ~/challenge/honeypot-capture.txt | sort | uniq -c | sort -rn` counts usernames, `$4` counts passwords. For countries, look each IP up in countries.txt with `grep`."
+  ],
+  "learned": "`198.51.100.200` alone made 48 of the 92 attempts, a typical brute-force bot working through a password list.\n\nIn the last 24 hours hive caught 6,600 attempts from 160 networks.\nCome back tomorrow for new logs, or see them live at https://rangeerts.me/#attacks.",
+  "questions": [
+   {
+    "prompt": "Which IP address had the most failed SSH logins in auth.log?",
+    "sha256": [
+     "fae7833f06e0b1d7a347165c251458b16d9224a7b411f0245eeb2e471db3e00e"
+    ]
+   },
+   {
+    "prompt": "How many different IP addresses tried to log in over SSH?",
+    "sha256": [
+     "19581e27de7ced00ff1ce50b2047e7a567c76b1cbaebabe5ef03f7c3017bb5b7"
+    ]
+   },
+   {
+    "prompt": "Use countries.txt: which country (two-letter code) sent the most SSH attempts?",
+    "sha256": [
+     "1843653496800edfd0d30326c82f53b0338ed408468cca4a2f1b52f2f6395fc9"
+    ]
+   },
+   {
+    "prompt": "Use access.log: which path (other than /) did the web scanner request?",
+    "sha256": [
+     "5e6e2af331e16d2ef4fd686fe304d2caaef2d2186832abbe2636cfee02779491"
+    ]
+   }
+  ],
+  "files": [
+   "access.log",
+   "auth.log",
+   "countries.txt",
+   "honeypot-capture.txt"
+  ]
+ }
+]
